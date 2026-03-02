@@ -1,0 +1,23 @@
+{
+  "name": "work_2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server/index.js",
+  "scripts": {
+    "dev:server": "npm i && nodemon server/index.js",
+    "dev:client": "cd client && npm i && npm run dev",
+    "dev": "npm-run-all --parallel dev:server dev:client"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14",
+    "npm-run-all": "^4.1.5"
+  }
+}
